@@ -1,0 +1,6 @@
+{
+  "name": "AulaWord — Academia Interactiva de Microsoft Word",
+  "description": "Curso interactivo completo de Microsoft Word paso a paso: partes de la ventana, menús de la cinta de opciones, creación de cartas, memorandos y hojas de vida, viñetas, columnas periodísticas, encabezados, numeración, tamaño carta y oficio, imágenes de fondo, comandos rápidos con ejemplos, simulador práctico y evaluaciones calificadas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

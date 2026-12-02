@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1E6FD9"/>
+      <stop offset="100%" stop-color="#103F91"/>
+    </linearGradient>
+    <linearGradient id="badgeGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#185ABD"/>
+      <stop offset="100%" stop-color="#0E3378"/>
+    </linearGradient>
+  </defs>
+
+  <!-- App Icon Rounded Background -->
+  <rect width="512" height="512" rx="112" fill="url(#bgGrad)"/>
+
+  <!-- Layered Word Document Sheet (Right Side) -->
+  <g transform="translate(158, 84)">
+    <!-- Band 1 (Light Sky Blue) -->
+    <path d="M24,0 H246 A24,24 0 0 1 270,24 V86 H0 V24 A24,24 0 0 1 24,0 Z" fill="#41A5EE"/>
+    <!-- Band 2 (Medium Azure) -->
+    <rect x="0" y="86" width="270" height="86" fill="#2B7CD3"/>
+    <!-- Band 3 (Word Royal Blue) -->
+    <rect x="0" y="172" width="270" height="86" fill="#185ABD"/>
+    <!-- Band 4 (Deep Navy) -->
+    <path d="M0,258 H270 V320 A24,24 0 0 1 246,344 H24 A24,24 0 0 1 0,320 Z" fill="#103F91"/>
+
+    <!-- Crisp Horizontal Document Lines on Right -->
+    <rect x="118" y="34" width="114" height="16" rx="8" fill="#FFFFFF" fill-opacity="0.9"/>
+    <rect x="118" y="120" width="114" height="16" rx="8" fill="#FFFFFF" fill-opacity="0.88"/>
+    <rect x="118" y="206" width="114" height="16" rx="8" fill="#FFFFFF" fill-opacity="0.85"/>
+    <rect x="118" y="292" width="84" height="16" rx="8" fill="#FFFFFF" fill-opacity="0.78"/>
+  </g>
+
+  <!-- Subtle Shadow Behind W Tile -->
+  <rect x="74" y="142" width="204" height="240" rx="28" fill="#071D49" fill-opacity="0.35"/>
+
+  <!-- Foreground W Emblem Tile -->
+  <rect x="66" y="136" width="204" height="240" rx="26" fill="url(#badgeGrad)" stroke="#41A5EE" stroke-opacity="0.45" stroke-width="4"/>
+
+  <!-- Bold Crisp Geometric "W" Letter -->
+  <path
+    d="M102 194 H131 L147 278 L167 204 H189 L209 278 L225 194 H254 L224 318 H196 L178 248 L160 318 H132 Z"
+    fill="#FFFFFF"
+  />
+</svg>
